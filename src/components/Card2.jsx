@@ -2,36 +2,36 @@ import React from "react";
 
 const cardData1 = [
   {
-    image: "/public/images/image 3.png",
+    image: "/public/images/image-3.png",
     title: "Mobile",
   },
   {
-    image: "/public/images/image 3 (3).png",
+    image: "/public/images/image-3-3.png",
     title: "Cosmetics",
   },
   {
-    image: "/public/images/image 3 (2).png",
+    image: "/public/images/image-3-2.png",
     title: "Electronics",
   },
   {
-    image: "/public/images/image 3 (1).png",
+    image: "/public/images/image-3-1.png",
     title: "Furniture",
   },
   {
-    image: "/public/images/image 3 (1).png",
+    image: "/public/images/image-3-1.png",
     title: "Galaxy A54",
   },
   {
-    image: "/public/images/image 3 (2).png",
+    image: "/public/images/image-3-2.png",
     title: "Galaxy Z Fold",
   },
 
   {
-    image: "/public/images/image 3 (2).png",
+    image: "/public/images/image-3-2.png",
     title: "Galaxy Z Fold",
   },
   {
-    image: "/public/images/image 3 (2).png",
+    image: "/public/images/image-3-2.png",
     title: "Galaxy Z Fold",
   },
 ];

@@ -15,7 +15,7 @@ const Card4 = () => {
       <div className="relative bg-blue-600 w-full h-144 flex justify-between p-15">
         <div className="flex flex-1">
           <div>
-            <img src="/public/images/MegaMart (1).png " className="mb-15" />
+            <img src="/public/images/MegaMart-1.png" className="mb-15" />
             <h1 className="text-white text-[20px] font-semibold mb-7.5">
               Contact Us
             </h1>
@@ -41,7 +41,7 @@ const Card4 = () => {
             <h1 className="text-white text-[20px] font-semibold mt-7.5">
               Download App
             </h1>
-            <img src="/public/images/Group 200.png" className="mt-5" />
+            <img src="/public/images/Group-200.png" className="mt-5" />
           </div>
         </div>
 

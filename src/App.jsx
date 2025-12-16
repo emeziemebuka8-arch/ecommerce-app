@@ -17,7 +17,7 @@ function App() {
       <div className="p-15 flex flex-col">
         <div className="flex  justify-between">
           <div className="flex flex-2">
-            <img className="" src="/public/images/Group 2.png" />
+            <img className="" src="/public/images/Group-2.png" />
             <h1 className="flex self-center ml-3 text-2xl text-blue-400">
               MegaMart
             </h1>

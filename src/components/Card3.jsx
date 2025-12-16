@@ -2,42 +2,42 @@ import React from "react";
 
 const cardData1 = [
   {
-    image: "/public/images/41624-7-groceries-hd-download-hd-png 1.png",
+    image: "/public/images/41624-7-groceries-hd-download-hd-png-1.png",
     title: "Daily Essentials",
     offer: "UP to 50% OFF",
   },
   {
-    image: "/public/images/54018-9-grocery-free-hq-image 2.png",
+    image: "/public/images/54018-9-grocery-free-hq-image-2.png",
     title: "Vegetables",
     offer: "UP to 50% OFF",
   },
   {
-    image: "/public/images/pngegg 1.png",
+    image: "/public/images/pngegg-1.png",
     title: "Fruits",
     offer: "UP to 50% OFF",
   },
   {
-    image: "/public/images/23410-4-strawberry-photo 1.png",
+    image: "/public/images/23410-4-strawberry-photo-1.png",
     title: "Strawberry",
     offer: "UP to 50% OFF",
   },
   {
-    image: "/public/images/22136-3-mango-fruit 1.png",
+    image: "/public/images/22136-3-mango-fruit-1.png",
     title: "Mango",
     offer: "UP to 50% OFF",
   },
   {
-    image: "/public/images/35763-7-cherry-fruit-file 1.png",
+    image: "/public/images/35763-7-cherry-fruit-file-1.png",
     title: "Cherry",
     offer: "UP to 50% OFF",
   },
 
   // {
-  //   image: "/public/images/image 3 (2).png",
+  //   image: "/public/images/image-3-2.png",
   //   title: "Galaxy Z Fold",
   // },
   // {
-  //   image: "/public/images/image 3 (2).png",
+  //   image: "/public/images/image-3-2.png",
   //   title: "Galaxy Z Fold",
   // },
 ];

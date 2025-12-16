@@ -52,7 +52,7 @@ const Imageslides = () => {
       <div>
         <img
           className="absolute top-[25%] left-25 text-2xl p-2  text-white cursor-pointer"
-          src="/public/images/Group 18.png"
+          src="/public/images/Group-18.png"
         />
       </div>
       <div className="flex top-4 ml-22 py-2 translate-y-[-140%] ">

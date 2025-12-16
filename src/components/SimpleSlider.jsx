@@ -15,49 +15,49 @@ function SimpleSlider() {
     <div className="slider-container">
       <Slider {...settings}>
         <div>
-          <img src="/public/images/Group 50.png" />
+          <img src="/public/images/Group-50.png" />
         </div>
         <div>
-          <img src="/public/images/Group 51.png" />
+          <img src="/public/images/Group-51.png" />
         </div>
         <div>
-          <img src="/public/images/Group 52.png" />
+          <img src="/public/images/Group-52.png" />
         </div>
         <div>
-          <img src="/public/images/Group 51.png" />
+          <img src="/public/images/Group-51.png" />
         </div>
         <div>
-          <img src="/public/images/Group 50.png" />
+          <img src="/public/images/Group-50.png" />
         </div>
         <div>
-          <img src="/public/images/Group 51.png" />
+          <img src="/public/images/Group-51.png" />
         </div>
         <div>
-          <img src="/public/images/Group 51.png" />
+          <img src="/public/images/Group-51.png" />
         </div>
         <div>
-          <img src="/public/images/Group 51.png" />
+          <img src="/public/images/Group-51.png" />
         </div>
         <div>
-          <img src="/public/images/Group 51.png" />
+          <img src="/public/images/Group-51.png" />
         </div>
         <div>
-          <img src="/public/images/Group 51.png" />
+          <img src="/public/images/Group-51.png" />
         </div>
         <div>
-          <img src="/public/images/Group 51.png" />
+          <img src="/public/images/Group-51.png" />
         </div>
         <div>
-          <img src="/public/images/Group 51.png" />
+          <img src="/public/images/Group-51.png" />
         </div>
         <div>
-          <img src="/public/images/Group 51.png" />
+          <img src="/public/images/Group-51.png" />
         </div>
         <div>
-          <img src="/public/images/Group 51.png" />
+          <img src="/public/images/Group-51.png" />
         </div>
         <div>
-          <img src="/public/images/Group 51.png" />
+          <img src="/public/images/Group-51.png" />
         </div>
       </Slider>
     </div>
