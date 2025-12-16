@@ -85,7 +85,6 @@ const Card4 = () => {
           className="absolute bg-blue-600 w-90 h-91 rounded-bl-full border border-blue-500  top-0 right-0
           "
         ></div>
-
         <div
           className="absolute bg-blue-500 w-85 h-86 rounded-bl-full  top-0 right-0
           "
