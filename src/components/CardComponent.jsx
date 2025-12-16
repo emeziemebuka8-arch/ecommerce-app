@@ -2,7 +2,7 @@ import React from "react";
 
 const cardData = [
   {
-    image: "/public/images/image-3.png",
+    image: "/images/image-3.png",
     title: "Galaxy S22 Ultra",
     desc1: "128GB Storage",
     desc2: "108MP Camera",
@@ -10,7 +10,7 @@ const cardData = [
     price: 59383.93,
   },
   {
-    image: "/public/images/image-3-1.png",
+    image: "/images/image-3-1.png",
     title: "Galaxy A54",
     desc1: "5000mAh Battery",
     desc2: "Super AMOLED",
@@ -18,7 +18,7 @@ const cardData = [
     price: 59383.93,
   },
   {
-    image: "/public/images/image-3-2.png",
+    image: "/images/image-3-2.png",
     title: "Galaxy Z Fold",
     desc1: "Foldable Display",
     desc2: "12GB RAM",
@@ -26,7 +26,7 @@ const cardData = [
     price: 59383.93,
   },
   {
-    image: "/public/images/image-3.png",
+    image: "/images/image-3.png",
     title: "Galaxy S22 Ultra",
     desc1: "128GB Storage",
     desc2: "108MP Camera",
@@ -34,7 +34,7 @@ const cardData = [
     price: 59383.93,
   },
   {
-    image: "/public/images/image-3-1.png",
+    image: "/images/image-3-1.png",
     title: "Galaxy A54",
     desc1: "5000mAh Battery",
     desc2: "Super AMOLED",
@@ -42,7 +42,7 @@ const cardData = [
     price: 59383.93,
   },
   {
-    image: "/public/images/image-3-2.png",
+    image: "/images/image-3-2.png",
     title: "Galaxy Z Fold",
     desc1: "Foldable Display",
     desc2: "12GB RAM",
